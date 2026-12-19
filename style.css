@@ -619,6 +619,7 @@ section{
     scroll-margin-top: 100px;
 }
 #about,
+#education,
 #skills,
 #projects,
 #contact {
@@ -628,6 +629,7 @@ section{
 }
 
 .about-section h2 span,
+.education-section h2 span,
 .skills-section h2 span,
 .projects-section h2 span,
 .contact-section h2 span {
@@ -637,6 +639,7 @@ section{
 /* All Headings - Purple Glow */
 
 .about-section h2,
+.education-section h2,
 .skills-section h2,
 .projects-section h2,
 .contact-section h2 {
@@ -650,6 +653,7 @@ section{
 /* Remove separate span colors */
 
 .about-section h2 span,
+.education-section h2 span,
 .skills-section h2 span,
 .projects-section h2 span,
 .contact-section h2 span {
